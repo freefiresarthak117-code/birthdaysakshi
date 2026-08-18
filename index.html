@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="google-site-verification" 
+content="XrUM8CyW8INd3XisxjlNSFXFCf5FfuqKK1pV9H1EsbA">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sakshi Birthday 🎂 | Happy Birthday Sakshi</title>
+
+<meta name="description"
+content="A special birthday surprise for Sakshi ❤️ Happy Birthday Sakshi!">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background: linear-gradient(135deg, #ffd9ef, #eadcff, #dff5ff);
+    color: #654b68;
+    overflow-x: hidden;
+}
+
+/* ---------- COMMON ---------- */
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ---------- FLOATING HEARTS ---------- */
+
+.floating {
+    position: fixed;
+    font-size: 30px;
+    animation: float 5s infinite ease-in-out;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.f1 { left: 5%; top: 15%; }
+.f2 { right: 8%; top: 35%; animation-delay: 1s; }
+.f3 { left: 12%; bottom: 20%; animation-delay: 2s; }
+.f4 { right: 15%; bottom: 12%; animation-delay: 3s; }
+.f5 { left: 22%; top: 7%; animation-delay: 1.5s; }
+.f6 { right: 25%; top: 12%; animation-delay: 2.5s; }
+
+@keyframes float {
+    0%,100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-25px) rotate(10deg);
+    }
+}
+
+/* ---------- PAGE 1 ---------- */
+
+.welcome {
+    text-align: center;
+    position: relative;
+    z-index: 3;
+}
+
+.welcome h1 {
+    color: #ff2874;
+    font-size: clamp(42px, 10vw, 76px);
+    line-height: 1.05;
+    margin: 0;
+    font-weight: bold;
+}
+
+.big-heart {
+    font-size: 65px;
+    margin: 20px 0;
+    animation: heartbeat 1.4s infinite;
+}
+
+@keyframes heartbeat {
+    0%,100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+.subtitle {
+    font-size: 28px;
+    margin: 25px 0 45px;
+}
+
+.main-btn {
+    border: none;
+    background: linear-gradient(135deg, #ff2874, #ff4d91);
+    color: white;
+    padding: 18px 45px;
+    border-radius: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 12px 30px rgba(255, 40, 116, .25);
+    transition: .3s;
+}
+
+.main-btn:hover {
+    transform: scale(1.06);
+}
+
+/* ---------- PAGE 2 ---------- */
+
+.gift-page {
+    text-align: center;
+    flex-direction: column;
+}
+
+.gift-page h2 {
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 70px;
+}
+
+.gift {
+    position: relative;
+    width: 300px;
+    height: 220px;
+    margin: auto;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.gift:hover {
+    transform: scale(1.05);
+}
+
+.gift-body {
+    position: absolute;
+    bottom: 0;
+    left: 25px;
+    width: 250px;
+    height: 150px;
+    background: #ff6091;
+    border-radius: 4px;
+    box-shadow: 0 15px 25px rgba(0,0,0,.12);
+}
+
+.gift-lid {
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    width: 280px;
+    height: 60px;
+    background: #ff2874;
+    border-radius: 6px;
+}
+
+.ribbon-v {
+    position: absolute;
+    left: 130px;
+    bottom: 0;
+    width: 40px;
+    height: 200px;
+    background: #ffd34d;
+    z-index: 3;
+}
+
+.ribbon-top-left,
+.ribbon-top-right {
+    position: absolute;
+    width: 80px;
+    height: 50px;
+    background: #ffd34d;
+    border-radius: 50%;
+    top: -10px;
+}
+
+.ribbon-top-left {
+    left: 105px;
+    transform: rotate(-25deg);
+}
+
+.ribbon-top-right {
+    right: 105px;
+    transform: rotate(25deg);
+}
+
+.tap-text {
+    font-size: 25px;
+    margin-top: 35px;
+}
+
+/* ---------- LETTER ---------- */
+
+.letter-page {
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+.letter {
+    width: min(700px, 94vw);
+    background: #fffdf5;
+    padding: 50px 55px;
+    border-radius: 8px;
+    box-shadow: 10px 10px 25px rgba(0,0,0,.18);
+    border-left: 5px solid #ffb2cf;
+    position: relative;
+    line-height: 1.8;
+}
+
+.letter h1 {
+    text-align: center;
+    color: #ff2874;
+    font-size: 48px;
+    margin-top: 0;
+}
+
+.letter p {
+    font-size: 23px;
+    margin: 30px 0;
+}
+
+.letter strong {
+    color: #4d3c4d;
+}
+
+/* ---------- COUNTER ---------- */
+
+.counter {
+    margin: 45px 0;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #ffd4ec, #f0d8ff);
+    border-radius: 30px;
+    text-align: center;
+}
+
+.counter h2 {
+    color: #ff2874;
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.counter-title {
+    font-size: 22px;
+}
+
+.time-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.time-box {
+    background: white;
+    padding: 20px 10px;
+    border-radius: 22px;
+    box-shadow: 0 8px 18px rgba(0,0,0,.08);
+}
+
+.time-box .number {
+    display: block;
+    color: #ff2874;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.time-box span:last-child {
+    font-size: 17px;
+}
+
+/* ---------- MUSIC ---------- */
+
+.music-btn {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 70px;
+    height: 70px;
+    border: none;
+    border-radius: 50%;
+    background: #ff2874;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+    z-index: 20;
+    box-shadow: 0 8px 25px rgba(255,40,116,.35);
+}
+
+/* ---------- MOBILE ---------- */
+
+@media(max-width:600px) {
+
+    .welcome h1 {
+        font-size: 43px;
+    }
+
+    .subtitle {
+        font-size: 22px;
+    }
+
+    .gift-page h2 {
+        font-size: 30px;
+        margin-bottom: 50px;
+    }
+
+    .gift {
+        transform: scale(.85);
+    }
+
+    .letter {
+        padding: 35px 25px;
+    }
+
+    .letter h1 {
+        font-size: 38px;
+    }
+
+    .letter p {
+        font-size: 20px;
+        line-height: 1.8;
+    }
+
+    .time-grid {
+        gap: 10px;
+    }
+
+    .time-box {
+        padding: 15px 5px;
+    }
+
+    .time-box .number {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating decorations -->
+<div class="floating f1">💗</div>
+<div class="floating f2">💖</div>
+<div class="floating f3">🌸</div>
+<div class="floating f4">💕</div>
+<div class="floating f5">✨</div>
+<div class="floating f6">💗</div>
+
+
+<!-- ================= PAGE 1 ================= -->
+
+<section id="page1" class="page">
+
+    <div class="welcome">
+
+        <h1>
+            Happyyy Birthdayyy<br>
+            To Youuu Sakshi 🎂
+        </h1>
+
+        <div class="big-heart">💗</div>
+
+        <div class="subtitle">
+            A little surprise is waiting for you... ✨
+        </div>
+
+        <button class="main-btn" onclick="openSurprise()">
+            Open Your Surprise 🎁
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PAGE 2 ================= -->
+
+<section id="page2" class="page gift-page hidden">
+
+    <h2>
+        Something special for you... 💝
+    </h2>
+
+    <div class="gift" onclick="openGift()">
+
+        <div class="gift-lid"></div>
+
+        <div class="gift-body"></div>
+
+        <div class="ribbon-v"></div>
+
+        <div class="ribbon-top-left"></div>
+        <div class="ribbon-top-right"></div>
+
+    </div>
+
+    <div class="tap-text">
+        Tap the box 🎁
+    </div>
+
+</section>
+
+
+<!-- ================= LETTER ================= -->
+
+<section id="page3" class="page letter-page hidden">
+
+    <div class="letter">
+
+        <h1>Dear Sakshi 🌸</h1>
+
+        <p>
+            <strong>Happyyy Birthdayyy Sakshi! 🎂✨</strong>
+        </p>
+
+        <p>
+            Sabse pehle toh I hope tumhara aaj ka din
+            bahut hi achha ho aur tumhare face par ek
+            badi si smile ho. 😊
+        </p>
+
+        <p>
+            Tumhari ek baat mujhe hamesha achhi lagti hai—
+            tum jis tarah se apne aas-paas ke logon ke
+            saath rehti ho, usmein ek alag si warmth hai.
+            Tumhari baaton mein ek simplicity hai, aur
+            shayad tumhe khud bhi realise nahi hoga ki
+            tumhari chhoti-chhoti cheezein saamne wale
+            ke liye kitni special ho sakti hain. 🌸
+        </p>
+
+        <p>
+            Tumhe kisi aur jaisa banne ki zarurat nahi hai,
+            kyunki tum jaisi ho, wahi tumhari sabse achhi
+            baat hai. ✨
+        </p>
+
+        <p>
+            Tum deserve karti ho ki tumhe life mein bahut
+            saari happiness mile, tumhare dreams poore hon
+            aur tumhe woh saari opportunities mile
+            jinki tum truly deserving ho. 💫
+        </p>
+
+        <p>
+            Tum deserve karti ho respect, genuine happiness,
+            achhe people, peaceful moments aur bahut saari
+            beautiful memories. 🌷
+        </p>
+
+        <p>
+            Kabhi apne aap ko underestimate mat karna.
+            Jo bhi dreams hain unke liye try karti rehna,
+            kyunki tumhare andar bahut kuch karne ki
+            capability hai. 💖
+        </p>
+
+        <p>
+            Bas itna hi kehna tha... hamesha khush rehna,
+            apni smile ko aise hi banaye rakhna aur jo bhi
+            tum chahti ho, woh tumhe mile. ✨
+        </p>
+
+
+        <!-- COUNTER -->
+
+        <div class="counter">
+
+            <h2>A Little Time Counter 💗</h2>
+
+            <div class="counter-title">
+                Since 02 September 2010 ✨
+            </div>
+
+            <div class="time-grid">
+
+                <div class="time-box">
+                    <span class="number" id="years">0</span>
+                    <span>Years</span>
+                </div>
+
+                <div class="time-box">
+                    <span class="number" id="months">0</span>
+                    <span>Months</span>
+                </div>
+
+                <div class="time-box">
+                    <span class="number" id="days">0</span>
+                    <span>Days</span>
+                </div>
+
+                <div class="time-box">
+                    <span class="number" id="hours">0</span>
+                    <span>Hours</span>
+                </div>
+
+                <div class="time-box">
+                    <span class="number" id="minutes">0</span>
+                    <span>Minutes</span>
+                </div>
+
+                <div class="time-box">
+                    <span class="number" id="seconds">0</span>
+                    <span>Seconds</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <p>
+            I hope tumhara ye saal tumhare liye bahut saari
+            beautiful memories lekar aaye. 🌸
+        </p>
+
+        <p>
+            Once again,
+            <strong>Happyyy Birthdayyy Sakshi! 🎂🎈✨</strong>
+        </p>
+
+        <h2 style="text-align:center;color:#ff2874;">
+            Keep smiling always 💗
+        </h2>
+
+    </div>
+
+</section>
+
+
+<!-- MUSIC BUTTON -->
+
+<button class="music-btn" onclick="toggleMusic()" id="musicButton">
+    🎵
+</button>
+
+<audio id="music" loop>
+   <source src="birthday.mp3" type="audio/mpeg">    
+</audio>
+
+
+<script>
+
+/* ================= PAGE CHANGE ================= */
+
+function openSurprise() {
+
+    document.getElementById("page1").classList.add("hidden");
+
+    document.getElementById("page2").classList.remove("hidden");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+
+/* ================= GIFT OPEN ================= */
+
+function openGift() {
+
+    document.getElementById("page2").classList.add("hidden");
+
+    document.getElementById("page3").classList.remove("hidden");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+    startTimer();
+
+}
+
+
+/* ================= LIVE TIMER ================= */
+
+const birthDate = new Date("2010-09-02T00:00:00");
+
+function startTimer() {
+
+    updateTimer();
+
+    setInterval(updateTimer, 1000);
+
+}
+
+function updateTimer() {
+
+    const now = new Date();
+
+    let years = now.getFullYear() - birthDate.getFullYear();
+
+    let months = now.getMonth() - birthDate.getMonth();
+
+    let days = now.getDate() - birthDate.getDate();
+
+    let hours = now.getHours() - birthDate.getHours();
+
+    let minutes = now.getMinutes() - birthDate.getMinutes();
+
+    let seconds = now.getSeconds() - birthDate.getSeconds();
+
+
+    if (seconds < 0) {
+        seconds += 60;
+        minutes--;
+    }
+
+    if (minutes < 0) {
+        minutes += 60;
+        hours--;
+    }
+
+    if (hours < 0) {
+        hours += 24;
+        days--;
+    }
+
+    if (days < 0) {
+
+        const previousMonth =
+            new Date(now.getFullYear(), now.getMonth(), 0);
+
+        days += previousMonth.getDate();
+        months--;
+
+    }
+
+    if (months < 0) {
+        months += 12;
+        years--;
+    }
+
+
+    document.getElementById("years").textContent = years;
+    document.getElementById("months").textContent = months;
+    document.getElementById("days").textContent = days;
+    document.getElementById("hours").textContent = hours;
+    document.getElementById("minutes").textContent = minutes;
+    document.getElementById("seconds").textContent = seconds;
+
+}
+
+
+/* ================= MUSIC ================= */
+
+const music = document.getElementById("music");
+const musicButton = document.getElementById("musicButton");
+
+let playing = false;
+
+function toggleMusic() {
+
+    if (playing) {
+
+        music.pause();
+        musicButton.textContent = "🎵";
+        playing = false;
+
+    } else {
+
+        music.play()
+        .then(() => {
+
+            musicButton.textContent = "⏸️";
+            playing = true;
+
+        })
+        .catch(() => {
+
+            alert("birthday.mp3 file ko index.html ke same folder me rakho 🎵");
+
+        });
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
